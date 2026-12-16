@@ -20,7 +20,14 @@ First-year BCA student at Shrimant Madhavrao Scindia Govt. Model Science College
   "stack": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "C++"],
   "focus": "Web development & static/mini projects"
 }
+
+
 ```
+### Languages & Tech
+
+> 🟠 **HTML5** &nbsp;&nbsp;&nbsp; 🟣 **CSS3** &nbsp;&nbsp;&nbsp; 🟡 **JavaScript** &nbsp;&nbsp;&nbsp; 🔵 **PHP** &nbsp;&nbsp;&nbsp; 🟢 **MySQL** &nbsp;&nbsp;&nbsp; 🔴 **C++**
+
+---
 [![Arihant's GitHub stats](https://github-readme-stats.vercel.app/api?username=Arihant-130&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/Arihant-130)
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arihant-130&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Arihant-130)
 
