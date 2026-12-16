@@ -1,7 +1,8 @@
-### Hi, I'm Arihant Jain 👋
+### Hi, I'm Arihant Jain
 
-BCA student building web apps, scripts, and mini-projects with **HTML, CSS, JavaScript, PHP, MySQL, and C++**.
+BCA student building web pages, mini-projects, and practical tools.
 
-- 🔧 **Currently working on:** Web projects & clean UI experiments
-- 💻 **Tech stack:** HTML · CSS · JavaScript · PHP · MySQL · C++ · Git
-- 🌱 **Learning:** Data structures, operating systems, and cleaner backend/frontend code
+- **Live Dashboard / Static Site:** [arihant-130.github.io](https://arihant-130.github.io)
+- **Stack:** `HTML` `CSS` `JavaScript` `PHP` `MySQL` `C++`
+
+![Contribution Graph](https://ghchart.rshah.org/39d353/Arihant-130)
