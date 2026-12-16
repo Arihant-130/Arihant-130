@@ -2,7 +2,7 @@
 
 ### Hello! I'm Arihant Jain
 
-First-year BCA student at Jiwaji University, Gwalior, learning web development, programming, and core computer subjects.
+First-year BCA student at Shrimant Madhavrao Scindia Govt. Model Science College, Gwalior, learning web development, programming, and core computer subjects.
 
 [![Instagram](https://img.shields.io/badge/Instagram-arihant.130-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/arihant.130/)
 [![Threads](https://img.shields.io/badge/Threads-arihant.130-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@arihant.130)
@@ -11,27 +11,16 @@ First-year BCA student at Jiwaji University, Gwalior, learning web development, 
 
 ---
 
-### About Me
-
-- **Student:** BCA 1st year at Jiwaji University
-- **Location:** Gwalior, India
-- **Building:** Static pages, web apps, and practice projects step by step
-- **Live Page:** [arihant-130.github.io](https://arihant-130.github.io)
-
----
-
-### What I Use & Study
-
-| Area | Details |
-| :--- | :--- |
-| **Web & UI** | `HTML` `CSS` `JavaScript` `Bootstrap` `PHP` `MySQL` |
-| **BCA Subjects** | `C++` `Data Structures` `Operating Systems` `Computer Architecture` `Mathematics` |
-| **Daily Tools** | `VS Code` `XAMPP` `Browser` `Windows` |
-
----
-
-### GitHub Stats
-
+```json
+{
+  "name": "Arihant Jain",
+  "handle": "Arihant-130",
+  "location": "Gwalior, India",
+  "college": "Shrimant Madhavrao Scindia Govt. Model Science College",
+  "stack": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "C++"],
+  "focus": "Web development & static/mini projects"
+}
+```
 [![Arihant's GitHub stats](https://github-readme-stats.vercel.app/api?username=Arihant-130&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/Arihant-130)
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arihant-130&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Arihant-130)
 
